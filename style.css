@@ -1,3 +1,142 @@
- .{
+*{
+    margin: 0;
+}
+nav div{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul{
+    display: flex;
+    gap: 60px;
+    list-style: none;
+}
+
+#banner{
+    width: 1600px;
+    width: 100%;
+    height: 675px;
     background-color: aqua;
- }
+    background-image: url(assets/hero-bg.png);
+
+}
+.banner-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.banner-content h1{
+    font-size: 75px;
+    font-weight: 900;
+}
+ .banner-content button{
+    background-color: #30b868;
+}
+.info-card img{
+    background-color:  aqua;
+}
+.about-container{
+display: flex;
+flex-direction: column;
+align-items: center;
+padding-top: 60px;
+}
+.about-info{
+   display: flex 
+}
+.info-card{
+   margin-right: 16px;
+   background-color: #ffffff;
+   box-shadow: 2px 2px 5px #c0c1c3;
+   margin-top: 45px;
+   padding: 24px 24px;
+   width: 350px;
+   height: 200px;
+}
+.info-card h3{
+    font-size: 22px;
+    font-weight: 600;
+    padding-bottom: 16px;
+}
+.info-card p{
+font-size: 14px;
+font-weight: 100;
+color: #627382; 
+line-height: 20px;
+width: 200px;
+height: 30px;
+}
+.info-card img{
+background-color: #f95555;
+width: 40px;
+height: 40px;
+border-radius: 35px;
+margin: 16px 16px;
+}
+.about-light{
+    display: flex;
+    gap: 60px;
+}
+.small-text{
+    margin-top: 100px;
+    color:#30b868;
+}
+.light-content h1{
+    width: 600px;
+    height: 120px;
+    font-size: 48px;
+    margin-top: 16px;
+}
+
+.cta-section{
+     background-color:#f7f6f2;
+     padding: 80px 20px;
+     text-allign: center;
+}
+.cta-container{
+    max-width: 700px;
+    margin: 0 auto;
+}
+.cta-container h2{
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 16px;
+
+}
+.cta-container p{
+    color: #555;
+    margin-bottom: 24px;
+
+}
+.cta-button{
+    display: inline-block;
+    background: #30b868;
+    padding: 14px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+.cta-container small{
+    display: block;
+    margin-top: 16px;
+    
+}
+.footer{
+    background: #0b1f33;
+    padding: 30px 20px 20px;
+}
+
+.footer-right { 
+  text-align: right;
+  padding-right: 7px;
+  padding-top: 20px;
+
+
+}
+.social-icons i{
+    padding-right: 7px;
+    padding-top: 10px;
+    
+}
+
